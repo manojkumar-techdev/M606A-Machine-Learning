@@ -123,21 +123,21 @@ Hyperparameter tuning is therefore included to investigate potential performance
 
 The final model selection should be based on the actual tuned-model test results.
 
-🚀 How to Run the Project
+## 🚀 How to Run the Project
 
-Step 1: Clone the Repository
+## Step 1: Clone the Repository
 
 git clone https://github.com/manojkumar-techdev/M606A-Machine-Learning.git
 
-Step 2: Open the Project Folder
+## Step 2: Open the Project Folder
 
 cd M606A-Machine-Learning
 
-Step 3: Install Required Libraries
+## Step 3: Install Required Libraries
 
 pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 
-Step 4: Prepare the Dataset
+## Step 4: Prepare the Dataset
 
 Download the dataset from Kaggle and place the CSV file in the project directory.
 
@@ -145,7 +145,7 @@ The expected filename is:
 
 House Price Prediction Dataset.csv
 
-Step 5: Open Jupyter Notebook
+## Step 5: Open Jupyter Notebook
 
 jupyter notebook
 
@@ -155,7 +155,7 @@ House_Price_Prediction_project_report.ipynb
 
 Run the notebook cells sequentially to reproduce the analysis and model evaluation.
 
-📁 Project Files
+## 📁 Project Files
 
 The repository includes the following project deliverables:
 
@@ -165,7 +165,7 @@ House_Price_Prediction_Project_Report_WebConvertedToHTML.html – HTML version o
 
 The dataset and supporting files should also be included in the repository if permitted by their licensing terms.
 
-⚠️ Limitations
+## ⚠️ Limitations
 
 The dataset contains missing values.
 
@@ -177,7 +177,7 @@ Initial baseline models achieved negative R² scores.
 
 Further validation using additional housing datasets is recommended.
 
-🔮 Future Improvements
+## 🔮 Future Improvements
 
 Explore additional regression algorithms, including XGBoost.
 
@@ -191,7 +191,7 @@ Improve model performance through further hyperparameter optimization.
 
 Validate predictions using independent housing datasets.
 
-📚 References
+## 📚 References
 
 Scikit-learn Documentation
 
@@ -205,9 +205,9 @@ Pandas Documentation
 
 NumPy Documentation
 
-👨‍🎓 Author
+## 👨‍🎓 Author
 
-Manoj Kumar
+### Manoj Kumar
 
 Module: M606A – Machine Learning
 
